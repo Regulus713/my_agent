@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment files — real API keys go here once you add hosted providers
+.env
+.env.*
+
+# Editor/OS noise
+.idea/
+.vscode/
+Thumbs.db
+*.log
