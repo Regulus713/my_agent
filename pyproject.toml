@@ -1,0 +1,8 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+description = "Local LLM agent harness with tool use (LM Studio)"
+requires-python = ">=3.10"
+dependencies = [
+    "openai==3.57.0",
+]

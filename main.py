@@ -1,6 +1,6 @@
 """Entry point: the interactive chat loop (a REPL).
 
-Run it with:  .venv\\Scripts\\python main.py   (from the project folder)
+Run it with:  uv run main.py   (from the project folder)
 
 REPL = Read-Eval-Print Loop: read a line of input, hand it to the agent,
 print the reply, repeat — same shape as the Python interpreter itself.
